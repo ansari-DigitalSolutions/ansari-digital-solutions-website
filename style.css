@@ -467,3 +467,6 @@ em { color: var(--saffron); font-style: normal; }
 .associate-card strong { color:var(--navy); font-size:.88rem; }
 .associate-card small { color:var(--muted); font-size:.72rem; }
 @media(max-width:760px) { .brand-logo {width:42px;height:42px;flex-basis:42px;} .associate-grid {grid-template-columns:1fr;} }
+
+/* Six-service layout adjustment for GST service card */
+@media (min-width: 1001px) { .service-card:nth-child(4) { grid-column: auto; } }
