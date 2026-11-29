@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#102a43"/>
-  <path d="M13 44 25 17h8l12 27h-8l-3-7H25l-3 7h-9Zm14-13h6l-3-7-3 7Z" fill="#f7f3ea"/>
-  <path d="M44 17h7v30h-7z" fill="#d48a25"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="ring" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#102a43"/><stop offset="1" stop-color="#12a99c"/></linearGradient></defs>
+<rect width="600" height="600" rx="36" fill="#fff"/>
+<circle cx="300" cy="300" r="278" fill="none" stroke="url(#ring)" stroke-width="20"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="800" fill="#102a43" text-anchor="middle">
+<text x="300" y="275" font-size="174" letter-spacing="-10">ADS</text>
+<text x="300" y="358" font-size="78" letter-spacing="7">ANSARI</text>
+<text x="300" y="410" font-size="44" letter-spacing="2" fill="#159d91">DIGITAL SOLUTIONS</text>
+</g>
+<g fill="#13a99c" stroke="#fff" stroke-width="9" stroke-linejoin="round">
+<path d="M110 300 L152 300 L152 264 L178 264 L178 232 L205 232 L205 196 L232 196 L232 167 L270 167 L270 205 L242 205 L242 229 L215 229 L215 261 L188 261 L188 291 L162 291 L162 319 L124 319 Z"/>
+<path d="M245 205 L278 183 L267 174 L310 167 L304 213 L295 202 L272 224 Z"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#102a43">
+<text x="300" y="460" font-size="29">Better Financial Visibility.</text>
+<text x="300" y="492" font-size="29">Better Business Decisions.</text>
+</g>
 </svg>
