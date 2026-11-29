@@ -160,9 +160,8 @@ em { color: var(--saffron); font-style: normal; }
 .services-section { background: #f3f0e8; }
 .section-heading { display: grid; grid-template-columns: 1fr .7fr; gap: 80px; align-items: end; margin-bottom: 55px; }
 .section-heading > p { color: var(--muted); font-size: .98rem; }
-.services-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
-.service-card { grid-column: span 2; position: relative; min-height: 300px; padding: 28px; background: var(--paper); border: 1px solid #e2dfd6; border-radius: var(--radius); transition: transform .25s ease, box-shadow .25s ease; }
-.service-card:nth-child(4) { grid-column: 2 / span 2; }
+.services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.service-card { grid-column: auto; position: relative; min-height: 300px; padding: 28px; background: var(--paper); border: 1px solid #e2dfd6; border-radius: var(--radius); transition: transform .25s ease, box-shadow .25s ease; }
 .service-card:hover { transform: translateY(-6px); box-shadow: 0 20px 45px rgba(16,42,67,.09); }
 .service-card.featured { background: var(--navy); color: var(--white); border-color: var(--navy); }
 .service-number { position: absolute; top: 26px; right: 28px; color: #9ba5ab; font-size: .68rem; font-weight: 800; }
@@ -235,7 +234,7 @@ em { color: var(--saffron); font-style: normal; }
     .hero-panel { max-width: 650px; width: 100%; margin-inline: auto; }
     .section-heading, .india-inner { grid-template-columns: 1fr; gap: 20px; }
     .services-grid { grid-template-columns: repeat(2, 1fr); }
-    .service-card, .service-card:nth-child(4) { grid-column: auto; }
+    .service-card { grid-column: auto; }
     .approach-grid { grid-template-columns: repeat(2, 1fr); }
     .approach-grid div:nth-child(2n) { border-right: 0; }
     .approach-grid div { border-bottom: 1px solid var(--line); }
@@ -468,5 +467,3 @@ em { color: var(--saffron); font-style: normal; }
 .associate-card small { color:var(--muted); font-size:.72rem; }
 @media(max-width:760px) { .brand-logo {width:42px;height:42px;flex-basis:42px;} .associate-grid {grid-template-columns:1fr;} }
 
-/* Six-service layout adjustment for GST service card */
-@media (min-width: 1001px) { .service-card:nth-child(4) { grid-column: auto; } }
