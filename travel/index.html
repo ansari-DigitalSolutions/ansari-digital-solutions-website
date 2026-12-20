@@ -41,6 +41,7 @@ async function submitEnquiry(event) {
   const formData = new FormData(form);
   const website = String(formData.get("website") || "");
   formData.delete("website");
+  formData.delete("cf-turnstile-response");
   const fields = {};
   for (const [key, value] of formData.entries()) fields[key] = String(value);
 
