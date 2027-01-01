@@ -28,6 +28,43 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="/insights.css">
+    <style>
+        .new-year-banner {
+            position: relative;
+            overflow: hidden;
+            padding: 1rem 1.25rem;
+            color: #fff;
+            text-align: center;
+            background: linear-gradient(110deg, #102a43 0%, #174b5b 52%, #9a7137 100%);
+            border-bottom: 1px solid rgba(255,255,255,.16);
+        }
+        .new-year-banner::after {
+            content: "";
+            position: absolute;
+            width: 15rem;
+            height: 15rem;
+            right: -5rem;
+            top: -10rem;
+            border: 1px solid rgba(255,255,255,.18);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .new-year-banner p { margin: 0; position: relative; z-index: 1; }
+        .new-year-banner strong {
+            display: inline-block;
+            margin-right: .45rem;
+            color: #f6d89b;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+        }
+        .new-year-banner span { color: rgba(255,255,255,.9); }
+        @media (max-width: 600px) {
+            .new-year-banner { padding: .85rem 1rem; }
+            .new-year-banner strong { display: block; margin: 0 0 .2rem; }
+            .new-year-banner span { font-size: .9rem; }
+        }
+    </style>
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -87,6 +124,10 @@
             </div>
         </nav>
     </header>
+
+    <div class="new-year-banner" role="region" aria-label="New Year greeting">
+        <p><strong>Happy New Year 2027</strong><span>Wishing you a year of clarity, confidence and better business decisions.</span></p>
+    </div>
 
     <main>
         <section class="hero" id="home">
@@ -350,7 +391,7 @@
                 <a href="#contact">Contact</a>
             </div>
             <div class="footer-note">
-                <span>© 2026 Ansari Digital Solutions</span>
+                <span>© 2027 Ansari Digital Solutions</span>
                 <span>Built in India</span>
             </div>
         </div>
