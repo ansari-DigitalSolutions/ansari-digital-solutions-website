@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="t d">
+<title id="t">ADS customisable India GST invoice template preview</title>
+<desc id="d">Illustrative preview of an editable Excel GST tax invoice with seller and customer details, item rows, GST calculations and grand total.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef3f6"/><stop offset="1" stop-color="#f8f5ed"/></linearGradient><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#102a43" flood-opacity=".14"/></filter></defs>
+<rect width="1200" height="820" rx="28" fill="url(#bg)"/>
+<g filter="url(#shadow)" transform="translate(75 48)">
+<rect width="1050" height="724" rx="16" fill="#fffdf8"/>
+<path d="M0 16Q0 0 16 0H1034Q1050 0 1050 16V88H0Z" fill="#102a43"/>
+<text x="38" y="56" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="1">TAX INVOICE | INDIA GST EDITION</text>
+<text x="40" y="126" fill="#647586" font-family="Arial,sans-serif" font-size="17" font-style="italic">ADS Business Templates | Customisable Excel Invoice</text>
+<g font-family="Arial,sans-serif" font-size="17">
+<rect x="38" y="154" width="974" height="120" rx="8" fill="#eaf1f6"/>
+<text x="58" y="188" fill="#173b59" font-weight="700">SELLER / SUPPLIER</text><text x="58" y="221" fill="#263746">Your business name and address</text><text x="58" y="250" fill="#263746">GSTIN and contact details</text>
+<text x="625" y="188" fill="#173b59" font-weight="700">INVOICE DETAILS</text><text x="625" y="221" fill="#263746">Invoice No.  |  Invoice Date</text><text x="625" y="250" fill="#263746">Supply Type: CGST + SGST / IGST</text>
+<rect x="38" y="294" width="974" height="84" rx="8" fill="#dce9f2"/>
+<text x="58" y="328" fill="#173b59" font-weight="700">BILL TO / RECIPIENT</text><text x="58" y="356" fill="#263746">Customer name, address, GSTIN and place of supply</text>
+<rect x="38" y="402" width="974" height="48" rx="5" fill="#174b70"/>
+<text x="58" y="433" fill="#fff" font-weight="700">#</text><text x="112" y="433" fill="#fff" font-weight="700">DESCRIPTION</text><text x="430" y="433" fill="#fff" font-weight="700">HSN / SAC</text><text x="585" y="433" fill="#fff" font-weight="700">QTY</text><text x="670" y="433" fill="#fff" font-weight="700">RATE</text><text x="800" y="433" fill="#fff" font-weight="700">GST %</text><text x="900" y="433" fill="#fff" font-weight="700">TAXABLE</text>
+<g fill="#fff0c9"><rect x="38" y="450" width="974" height="43"/><rect x="38" y="495" width="974" height="43"/><rect x="38" y="540" width="974" height="43"/></g>
+<g fill="#34495a"><text x="58" y="478">1</text><text x="112" y="478">Product / Service description</text><text x="430" y="478">HSN / SAC</text><text x="585" y="478">2</text><text x="670" y="478">₹ 2,345</text><text x="800" y="478">18%</text><text x="900" y="478">₹ 4,590</text><text x="58" y="523">2</text><text x="112" y="523">Additional line item</text><text x="58" y="568">3</text><text x="112" y="568">Add more items as needed</text></g>
+<rect x="612" y="604" width="400" height="91" rx="8" fill="#eaf1f6"/>
+<text x="636" y="635" fill="#173b59" font-weight="700">Taxable subtotal</text><text x="636" y="662" fill="#34495a">CGST  |  SGST  |  IGST  |  Round off</text><path d="M612 672H1012V695H612Z" fill="#102a43"/><text x="636" y="690" fill="#fff" font-size="16" font-weight="700">GRAND TOTAL</text><text x="58" y="640" fill="#173b59" font-weight="700">Editable Excel workbook</text><text x="58" y="670" fill="#647586">Customise fields, add your details and export to PDF.</text>
+</g></g></svg>
