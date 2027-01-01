@@ -137,7 +137,7 @@ if (insightTabs.length) {
 
     let searchEntries = null;
     let loading = false;
-    const normalise = value => value.toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^\\p{L}\\p{N}]+/gu, " ").trim();
+    const normalise = value => value.toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
     const render = matches => {
         results.replaceChildren();
         if (!matches.length) {
