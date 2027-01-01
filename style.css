@@ -467,3 +467,29 @@ em { color: var(--saffron); font-style: normal; }
 .associate-card small { color:var(--muted); font-size:.72rem; }
 @media(max-width:760px) { .brand-logo {width:42px;height:42px;flex-basis:42px;} .associate-grid {grid-template-columns:1fr;} }
 
+
+/* Outsourced bookkeeping service */
+.bookkeeping-hero-image { overflow:hidden; border-radius:26px; background:#f3f0e8; box-shadow:var(--shadow); }
+.bookkeeping-hero-image img,.bookkeeping-report-image { display:block; width:100%; height:auto; }
+.bookkeeping-report-image { border-radius:22px; box-shadow:var(--shadow); }
+.bookkeeping-image-caption { margin-top:14px; color:var(--muted); font-size:.82rem; }
+.bookkeeping-steps { margin-top:34px; border-top:1px solid var(--line); }
+.bookkeeping-steps div { display:grid; grid-template-columns:48px 1fr; gap:15px; align-items:center; padding:18px 0; border-bottom:1px solid var(--line); }
+.bookkeeping-steps span { color:var(--saffron); font-size:.7rem; font-weight:800; }
+.bookkeeping-steps strong { color:var(--navy); font-size:.9rem; }
+
+/* Accessible Services dropdown navigation */
+.services-dropdown { position:relative; }
+.services-dropdown details { position:relative; }
+.services-dropdown summary { display:flex; align-items:center; gap:7px; padding:0; color:#425466; font-size:.86rem; font-weight:600; cursor:pointer; list-style:none; white-space:nowrap; }
+.services-dropdown summary::-webkit-details-marker { display:none; }
+.services-dropdown summary:hover,.services-dropdown details[open] summary { color:var(--navy); }
+.services-dropdown summary span { font-size:1rem; }
+.services-dropdown-menu { position:absolute; top:calc(100% + 18px); left:-18px; z-index:1100; display:grid; grid-template-columns:1fr; gap:2px; min-width:265px; padding:10px; border:1px solid var(--line); border-radius:14px; background:var(--paper); box-shadow:0 18px 38px rgba(8,27,45,.14); }
+.services-dropdown-menu a { display:block; padding:11px 12px; border-radius:8px; color:#425466; font-size:.82rem; font-weight:600; }
+.services-dropdown-menu a:hover { background:var(--cream); color:var(--navy); }
+@media(max-width:760px) {
+ .services-dropdown summary { padding:13px 4px; font-size:.9rem; }
+ .services-dropdown-menu { position:static; min-width:0; margin:0 0 8px 10px; padding:5px; border:0; border-left:2px solid var(--saffron); border-radius:0; box-shadow:none; background:transparent; }
+ .services-dropdown-menu a { padding:10px 12px; }
+}
