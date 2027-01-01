@@ -95,6 +95,16 @@
     }
     </script>
 
+<style>
+.template-promo{background:#f5f2ea}
+.template-promo-grid{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:56px}
+.template-promo-copy{max-width:560px}
+.template-promo-copy>p:not(.eyebrow){color:var(--muted);margin:20px 0 28px;line-height:1.8}
+.template-promo-image{display:block;padding:18px;border:1px solid #dedbd1;border-radius:22px;background:#fffdf8;box-shadow:var(--shadow);transition:transform .2s ease}
+.template-promo-image:hover{transform:translateY(-4px)}
+.template-promo-image img{display:block;width:100%;height:auto}
+@media(max-width:800px){.template-promo-grid{grid-template-columns:1fr;gap:32px}}
+</style>
 </head>
 <body>
     <header class="site-header">
@@ -123,6 +133,7 @@
                         <a href="/services/gst/">GST Compliance & Support</a>
                     </div></details></li>
                     <li><a href="/insights/">Insights</a></li>
+                    <li><a href="/templates/excel-invoice-templates/">Templates &amp; Tools</a></li>
                     <li><a href="/ads/#about">About</a></li>
                     <li><a href="/ads/#approach">Approach</a></li>
                     <li><a href="/ads/#contact">Contact</a></li>
@@ -275,7 +286,20 @@
             </div>
         </section>
 
-        <section class="section insights-section" id="insights">
+        <section class="section template-promo" id="templates-tools">
+  <div class="container template-promo-grid">
+    <div class="template-promo-copy">
+      <p class="eyebrow">ADS BUSINESS TEMPLATES</p>
+      <h2>Practical tools for <em>everyday finance work.</em></h2>
+      <p>Explore editable Excel templates designed to make routine business finance tasks clearer and more organised. Start with our customisable India GST invoice template.</p>
+      <a class="button button-primary" href="/templates/excel-invoice-templates/">Explore Excel Invoice Templates <span>↗</span></a>
+    </div>
+    <a class="template-promo-image" href="/templates/excel-invoice-templates/" aria-label="View ADS customisable GST invoice template">
+      <img src="/assets/ads-gst-invoice-preview.svg" alt="Preview of the ADS customisable India GST invoice Excel template">
+    </a>
+  </div>
+</section>
+<section class="section insights-section" id="insights">
             <div class="container">
                 <div class="section-heading">
                     <div><p class="eyebrow">ADS INSIGHTS</p><h2>Useful ideas for <em>better business decisions.</em></h2></div>
