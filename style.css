@@ -493,3 +493,20 @@ em { color: var(--saffron); font-style: normal; }
  .services-dropdown-menu { position:static; min-width:0; margin:0 0 8px 10px; padding:5px; border:0; border-left:2px solid var(--saffron); border-radius:0; box-shadow:none; background:transparent; }
  .services-dropdown-menu a { padding:10px 12px; }
 }
+
+/* Shared footer layout across homepage and service pages */
+.footer-brand-block { min-width:0; }
+.footer-brand .brand-logo { width:48px; height:48px; flex:0 0 48px; object-fit:contain; }
+.footer-brand .brand-copy strong { color:#fff; }
+.footer-brand .brand-copy small { color:#9eacb7; }
+.footer-links > strong { margin-bottom:5px; color:#fff; font-size:.78rem; letter-spacing:.04em; }
+.footer-links a { color:#c3cdd5; transition:color .2s ease; }
+.footer-links a:hover { color:#f0b85f; }
+.footer-copyright { margin-top:10px; color:#8393a0; font-size:.7rem; }
+.footer-copyright + .footer-copyright { margin-top:-6px; }
+.services-dropdown summary { font-family:inherit; }
+.services-dropdown summary:focus-visible,.services-dropdown-menu a:focus-visible,.nav-links a:focus-visible { outline:2px solid var(--saffron); outline-offset:4px; border-radius:5px; }
+.services-dropdown details[open] .services-dropdown-menu { animation:ads-menu-in .16s ease-out; }
+@keyframes ads-menu-in { from { opacity:0; transform:translateY(-5px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:1000px) { .footer-grid { grid-template-columns:1fr 1fr; } .footer-company { grid-column:1/-1; } }
+@media(max-width:760px) { .footer-grid { grid-template-columns:1fr; gap:30px; } .footer-company { grid-column:auto; } .footer-brand .brand-logo { width:42px; height:42px; flex-basis:42px; } .footer-links { gap:9px; } }
