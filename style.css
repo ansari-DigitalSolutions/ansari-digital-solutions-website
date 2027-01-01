@@ -467,3 +467,13 @@ em { color: var(--saffron); font-style: normal; }
 .associate-card small { color:var(--muted); font-size:.72rem; }
 @media(max-width:760px) { .brand-logo {width:42px;height:42px;flex-basis:42px;} .associate-grid {grid-template-columns:1fr;} }
 
+
+/* Outsourced bookkeeping service */
+.bookkeeping-hero-image { overflow:hidden; border-radius:26px; background:#f3f0e8; box-shadow:var(--shadow); }
+.bookkeeping-hero-image img,.bookkeeping-report-image { display:block; width:100%; height:auto; }
+.bookkeeping-report-image { border-radius:22px; box-shadow:var(--shadow); }
+.bookkeeping-image-caption { margin-top:14px; color:var(--muted); font-size:.82rem; }
+.bookkeeping-steps { margin-top:34px; border-top:1px solid var(--line); }
+.bookkeeping-steps div { display:grid; grid-template-columns:48px 1fr; gap:15px; align-items:center; padding:18px 0; border-bottom:1px solid var(--line); }
+.bookkeeping-steps span { color:var(--saffron); font-size:.7rem; font-weight:800; }
+.bookkeeping-steps strong { color:var(--navy); font-size:.9rem; }
